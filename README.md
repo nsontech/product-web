@@ -15,13 +15,17 @@ No package installation or build command is required.
 - `index.html` — page content and sections
 - `styles.css` — layout, colors, responsive design, and animation
 - `script.js` — mobile navigation, scroll effects, form validation, and contact action
-- `assets/home-automation-controller.jpg` — controller product photo
-- `assets/home-automation-controller-overview.jpg` — controller interface overview
-- `assets/home-automation-controller-datasheet.pdf` — product datasheet
+- `assets/projects/` — public project photos, videos, and documents, grouped by project folder
+- `assets/projects/README.md` — steps for adding a project and embedding a video
+- `assets/projects/home-automation-controller/` — the controller photos and datasheet shown on the site
 
 ## Before publishing
 
 The published contact email is `nsontechinnovation@gmail.com`.
+
+## Add project photos or videos
+
+Create a folder for the project inside `assets/projects/`, copy its media into that folder, then copy and edit a project card in `index.html`. Static hosting does not display files just because they are inside a folder, so each project needs a card with links to its media. See [`assets/projects/README.md`](assets/projects/README.md) for a video example and the exact steps. After adding the card and files, publish the updated site folder again.
 
 The contact form currently validates the visitor's entries and opens their email application using `mailto:`. For submissions that work without an email app, connect the form to a service such as Formspree, Netlify Forms, or your own server endpoint.
 
