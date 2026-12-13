@@ -26,6 +26,7 @@
       <nav class="site-nav" id="site-menu" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#features">Features</a>
+        <a href="#projects">Projects</a>
         <a href="#specifications">Specifications</a>
         <a class="nav-cta" href="#contact">Contact us</a>
       </nav>
@@ -53,7 +54,7 @@
         <div class="hero-visual reveal reveal-delay">
           <div class="product-frame">
             <div class="frame-label">Featured product <span>01</span></div>
-            <img src="assets/home-automation-controller.jpg" alt="Four-channel home automation controller in a flanged enclosure">
+            <img src="assets/projects/home-automation-controller/home-automation-controller.jpg" alt="Four-channel home automation controller in a flanged enclosure">
           </div>
           <div class="signal-card" aria-hidden="true">
             <span class="signal-dot"></span>
@@ -121,13 +122,62 @@
       </div>
     </section>
 
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-intro projects-intro reveal">
+          <div>
+            <p class="eyebrow dark"><span></span> Project gallery</p>
+            <h2>Explore what we’re building.</h2>
+          </div>
+          <p>Browse project photos and videos, then open a project’s details to learn about the design.</p>
+        </div>
+
+        <article class="project-card reveal">
+          <div class="project-card-media" aria-label="Home automation controller project photos">
+            <a class="project-photo project-photo-primary" href="assets/projects/home-automation-controller/home-automation-controller.jpg" target="_blank" rel="noopener" aria-label="Open the home automation controller photo">
+              <img src="assets/projects/home-automation-controller/home-automation-controller.jpg" alt="Four-channel home automation controller in its enclosure" loading="lazy">
+            </a>
+            <a class="project-photo project-photo-secondary" href="assets/projects/home-automation-controller/home-automation-controller-overview.jpg" target="_blank" rel="noopener" aria-label="Open the controller interface overview photo">
+              <img src="assets/projects/home-automation-controller/home-automation-controller-overview.jpg" alt="Labeled overview of the controller’s power, relay, and programming connections" loading="lazy">
+            </a>
+          </div>
+          <div class="project-card-copy">
+            <p class="project-category">Electronics · Product development</p>
+            <h3>4-channel home automation controller</h3>
+            <p>A programmable relay controller designed with four outputs, a manual-switch input, and a UART programming interface.</p>
+            <div class="project-card-actions">
+              <a class="button button-primary" href="#specifications">Explore project details <span aria-hidden="true">→</span></a>
+              <a class="text-link dark-link" href="assets/projects/home-automation-controller/home-automation-controller-datasheet.pdf" target="_blank" rel="noopener">View datasheet <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card-media project-media-pair" aria-label="Car wash vendo machine project video and 2D circuit board view">
+            <video controls preload="metadata" aria-label="Car wash vendo machine future project video">
+              <source src="assets/projects/car-wash-vendo-machine/car-wash-vendo-machine.mp4" type="video/mp4">
+              Your browser does not support embedded video. <a href="assets/projects/car-wash-vendo-machine/car-wash-vendo-machine.mp4">Open the video</a>.
+            </video>
+            <a class="project-photo project-photo-board" href="assets/projects/car-wash-vendo-machine/2d-view.png" target="_blank" rel="noopener" aria-label="Open the car wash vendo machine 2D circuit board view">
+              <img src="assets/projects/car-wash-vendo-machine/2d-view.png" alt="2D PCB layout for the car wash vendo machine project" loading="lazy">
+            </a>
+          </div>
+          <div class="project-card-copy">
+            <p class="project-category">Future project</p>
+            <h3>Car wash vendo machine</h3>
+            <p>Video preview and 2D circuit board layout for an upcoming project.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="section specifications" id="specifications">
       <div class="container spec-grid">
         <div class="spec-copy reveal">
           <p class="eyebrow dark"><span></span> Featured project</p>
           <h2>4-channel home automation controller.</h2>
           <p>A programmable relay controller with four normally open outputs, a local manual-switch input, and a UART programming interface.</p>
-          <a class="text-link dark-link" href="assets/home-automation-controller-datasheet.pdf" target="_blank" rel="noopener">View product datasheet (PDF) <span aria-hidden="true">↗</span></a>
+        <a class="text-link dark-link" href="assets/projects/home-automation-controller/home-automation-controller-datasheet.pdf" target="_blank" rel="noopener">View product datasheet (PDF) <span aria-hidden="true">↗</span></a>
         </div>
 
         <div class="spec-table-wrap reveal" role="region" aria-label="Featured controller specifications" tabindex="0">
@@ -146,11 +196,11 @@
         </div>
         <div class="project-gallery reveal" role="group" aria-label="Home automation controller images">
           <figure>
-            <img src="assets/home-automation-controller.jpg" alt="Front view of the four-channel controller showing its relay terminals and board labels" loading="lazy">
+            <img src="assets/projects/home-automation-controller/home-automation-controller.jpg" alt="Front view of the four-channel controller showing its relay terminals and board labels" loading="lazy">
             <figcaption>Four-channel controller hardware</figcaption>
           </figure>
           <figure>
-            <img src="assets/home-automation-controller-overview.jpg" alt="Controller overview showing the four outputs, power inputs, IO27, RESET, BOOT, and UART" loading="lazy">
+            <img src="assets/projects/home-automation-controller/home-automation-controller-overview.jpg" alt="Controller overview showing the four outputs, power inputs, IO27, RESET, BOOT, and UART" loading="lazy">
             <figcaption>Controller interface overview</figcaption>
           </figure>
         </div>
