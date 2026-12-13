@@ -1,36 +1,21 @@
-# Nson Tech Innovation Website
+# Project media
 
-A responsive, single-page product website built with plain HTML, CSS, and JavaScript.
+Put each project’s public photos, videos, and optional PDF files in its own folder here. The website does not publish a folder listing automatically: add a project card in `index.html` so visitors can browse the files.
 
-## Open in VS Code
+## Add a project
 
-1. Extract `nson-tech-website.zip`.
-2. Open the extracted `nson-tech-website` folder in VS Code.
-3. Open `index.html` in a browser, or install the **Live Server** VS Code extension and click **Go Live**.
+1. Create a folder with a short project name, for example `assets/projects/solar-monitor/`.
+2. Add web-ready media files there. Use `.jpg`, `.webp`, or `.png` for photos and `.mp4` (H.264 video with AAC audio) for broad browser support. Keep filenames simple, such as `overview.jpg` and `demo.mp4`.
+3. Copy the `<article class="project-card">...</article>` block in `index.html` and update its title, description, labels, and file paths.
+4. For video, place a video element in the card media area:
 
-No package installation or build command is required.
+```html
+<video controls preload="metadata" poster="assets/projects/solar-monitor/overview.jpg">
+  <source src="assets/projects/solar-monitor/demo.mp4" type="video/mp4">
+  Your browser does not support embedded video. <a href="assets/projects/solar-monitor/demo.mp4">Open the video</a>.
+</video>
+```
 
-## Files
+5. Add a descriptive `alt` text to each project photo. Keep videos reasonably compressed so the site loads well on mobile connections.
 
-- `index.html` — page content and sections
-- `styles.css` — layout, colors, responsive design, and animation
-- `script.js` — mobile navigation, scroll effects, form validation, and contact action
-- `assets/projects/` — public project photos, videos, and documents, grouped by project folder
-- `assets/projects/README.md` — steps for adding a project and embedding a video
-- `assets/projects/home-automation-controller/` — the controller photos and datasheet shown on the site
-
-## Before publishing
-
-The published contact email is `nsontechinnovation@gmail.com`.
-
-## Add project photos or videos
-
-Create a folder for the project inside `assets/projects/`, copy its media into that folder, then copy and edit a project card in `index.html`. Static hosting does not display files just because they are inside a folder, so each project needs a card with links to its media. See [`assets/projects/README.md`](assets/projects/README.md) for a video example and the exact steps. After adding the card and files, publish the updated site folder again.
-
-The contact form currently validates the visitor's entries and opens their email application using `mailto:`. For submissions that work without an email app, connect the form to a service such as Formspree, Netlify Forms, or your own server endpoint.
-
-Review the company description and technical specifications before publishing to ensure every statement matches the final production unit. The datasheet notes that relay contact ratings do not by themselves establish the complete assembly rating for household mains loads.
-
-## Publish options
-
-You can upload the folder to GitHub Pages, Netlify, Cloudflare Pages, or any standard web host. The entry file is `index.html`.
+The current project files are in `assets/projects/home-automation-controller/` and `assets/projects/car-wash-vendo-machine/` (video and 2D PCB view).
